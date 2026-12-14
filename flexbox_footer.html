@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Footer</title>
+
+    <style>
+        footer {
+            background-color: black;
+            color: white;
+            padding: 30px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            width: 30%;
+        }
+
+        @media (max-width: 768px) {
+            footer {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <footer>
+
+        <div class="box">
+            <h2>About</h2>
+            <p>We provide services.</p>
+        </div>
+
+        <div class="box">
+            <h2>Quick Links</h2>
+            <p>Home | About | Services</p>
+        </div>
+
+        <div class="box">
+            <h2>Contact</h2>
+            <p>Email: example@gmail.com</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
+</body>
+</html>

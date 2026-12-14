@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Dashboard</title>
+
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            grid-template-rows: 70px 300px 60px;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            grid-column: 1 / 3;
+            padding: 10px;
+        }
+
+        aside {
+            background-color: skyblue;
+            padding: 15px;
+        }
+
+        main {
+            background-color: lightgreen;
+            padding: 15px;
+        }
+
+        footer {
+            background-color: gray;
+            grid-column: 1 / 3;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h2>My Dashboard</h2>
+        </header>
+
+        <aside>
+            <h3>Sidebar</h3>
+            <p>Dashboard</p>
+            <p>Users</p>
+            <p>Reports</p>
+            <p>Settings</p>
+        </aside>
+
+        <main>
+            <h2>Main Content</h2>
+            <p>Welcome to Dashboard.</p>
+        </main>
+
+        <footer>
+            Copyright 2026
+        </footer>
+
+    </div>
+
+</body>
+</html>
+</body>
+</html>
